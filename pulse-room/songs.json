@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "album": "After Hours",
+    "genre": "Pop",
+    "favorite": true
+  },
+  {
+    "id": 2,
+    "title": "Die With A Smile",
+    "artist": "Lady Gaga & Bruno Mars",
+    "album": "Single",
+    "genre": "Pop",
+    "favorite": false
+  }
+]
